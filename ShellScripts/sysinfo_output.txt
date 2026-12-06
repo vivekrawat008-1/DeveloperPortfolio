@@ -1,0 +1,19 @@
+==================================================
+ System Report | Shreyansh Bisht | Roll No: 2601010181 | Fri Dec  4 02:00:31 UTC 2026
+==================================================
+
+--- CPU ---
+CPU(s):                                  8
+Model name:                              Intel(R) Core(TM) i5-8350U CPU @ 1.70GHz
+
+--- Memory ---
+Total: 3.8Gi  Used: 464Mi
+
+--- Top 3 processes by CPU usage ---
+PID USER %CPU COMMAND
+    541 shrey    50.0 sort
+    540 shrey    50.0 ps
+    534 shrey     4.4 sysinfo.sh
+
+==================================================
+Report generated successfully.
